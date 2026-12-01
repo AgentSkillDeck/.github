@@ -37,6 +37,7 @@ In Claude Code:
 | App | What it does |
 |---|---|
 | **[Keepwatch](https://github.com/AgentSkillDeck/keepwatch)** | A free Mac menu-bar app and CLI: keeps your Mac awake while Claude Code, Codex and other agents run, even with the lid closed; lists and stops agent sessions; mic and camera switches and alerts; security checks; apps by memory. Signed and notarized. [Website](https://agentskilldeck.github.io/keepwatch/) |
+| **[Perch](https://github.com/AgentSkillDeck/perch)** | A free 3D desktop pet for macOS, Windows and Linux. Nine pets walk along your screen, and you can tap, squish, feed or talk to them. It tells you when Claude Code or Codex finishes, and it steps away during meetings. Beta. |
 
 More plugins are on the way.
 
