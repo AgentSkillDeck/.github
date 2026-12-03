@@ -15,6 +15,10 @@
   <a href="https://github.com/AgentSkillDeck/skills/blob/main/LICENSE">Apache-2.0</a>
 </p>
 
+<p align="center">
+  <a href="https://ko-fi.com/laxsociety"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
+</p>
+
 ## Get started
 
 In Claude Code:
@@ -44,5 +48,7 @@ More plugins are on the way.
 ## Contributing
 
 Issues and pull requests are welcome in [AgentSkillDeck/skills](https://github.com/AgentSkillDeck/skills). Pull requests need a maintainer review before merging.
+
+To support the work, you can tip on [Ko-fi](https://ko-fi.com/laxsociety).
 
 Part of [Lax Society](https://laxsociety.github.io): open-source apps, built in public.
