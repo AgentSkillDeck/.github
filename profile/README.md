@@ -19,6 +19,16 @@
   <a href="https://ko-fi.com/laxsociety"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
 </p>
 
+## Perch, a free 3D desktop pet
+
+<p align="center">
+  <a href="https://agentskilldeck.github.io/perch/"><img src="https://agentskilldeck.github.io/perch/img/hero-poster.png" alt="Perch pets in a row on a desk: a cat, duck, corgi, slime, hamster, dragon and penguin" width="640"></a>
+</p>
+
+A little 3D pet that walks along your screen and lives in your menu bar, on Mac, Windows and Linux. Tap it, squish it, feed it or have a chat, and it'll let you know when Claude Code or Codex is done. Free and open source.
+
+**[Website](https://agentskilldeck.github.io/perch/)** · **[GitHub](https://github.com/AgentSkillDeck/perch)** · **[Support on Ko-fi](https://ko-fi.com/laxsociety)**
+
 ## Get started
 
 In Claude Code:
@@ -40,8 +50,8 @@ In Claude Code:
 
 | App | What it does |
 |---|---|
+| **[Perch](https://github.com/AgentSkillDeck/perch)** | A free 3D desktop pet for macOS, Windows and Linux. Pets walk along your screen, and you can tap, squish, feed or talk to them. It tells you when Claude Code or Codex finishes, and it steps away during meetings. Beta. [Website](https://agentskilldeck.github.io/perch/) |
 | **[Keepwatch](https://github.com/AgentSkillDeck/keepwatch)** | A free Mac menu-bar app and CLI: keeps your Mac awake while Claude Code, Codex and other agents run, even with the lid closed; lists and stops agent sessions; mic and camera switches and alerts; security checks; apps by memory. Signed and notarized. [Website](https://agentskilldeck.github.io/keepwatch/) |
-| **[Perch](https://github.com/AgentSkillDeck/perch)** | A free 3D desktop pet for macOS, Windows and Linux. Nine pets walk along your screen, and you can tap, squish, feed or talk to them. It tells you when Claude Code or Codex finishes, and it steps away during meetings. Beta. |
 
 More plugins are on the way.
 
